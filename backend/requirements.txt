@@ -1,0 +1,11 @@
+requests
+python-dotenv
+fastapi
+uvicorn
+langchain
+langchain-groq
+langchain-google-genai
+langchain-huggingface
+sentence-transformers
+chromadb
+streamlit
