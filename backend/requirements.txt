@@ -1,11 +1,35 @@
-requests
-python-dotenv
+# requests
+# python-dotenv
+# fastapi
+# uvicorn
+# langchain
+# langchain-groq
+# langchain-google-genai
+# langchain-huggingface
+# sentence-transformers
+# chromadb
+#  streamlit
+
+# Web Framework
 fastapi
 uvicorn
-langchain
-langchain-groq
-langchain-google-genai
-langchain-huggingface
-sentence-transformers
-chromadb
+pydantic
 streamlit
+
+# Environment Variables
+python-dotenv
+
+# Git Cloning
+GitPython
+
+# LangChain Ecosystem
+langchain
+langchain-core
+langchain-text-splitters
+langchain-mistralai
+langchain-chroma
+langchain-huggingface
+
+# Vector Database & Embeddings
+chromadb
+sentence-transformers
